@@ -1,0 +1,5 @@
+{
+  "name": "Valentine Case Workflow",
+  "description": "A structured romantic medical case workflow that leads the user through clinical symptoms toward a final emotional decision.",
+  "requestFramePermissions": []
+}
